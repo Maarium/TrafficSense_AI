@@ -1,0 +1,2 @@
+discovery_records,holdout_records,minimum_support,minimum_confidence,minimum_lift,maximum_itemset_length,discovery_severe_baseline,holdout_severe_baseline,apriori_seconds,fpgrowth_seconds,same_itemsets,same_support_values,discovered_rules,holdout_consistent_rules
+412276,101525,0.005,0.3,1.2,3,0.23703053294395016,0.2624378231962571,3.6207558800006154,5.502181730999837,True,True,43,43

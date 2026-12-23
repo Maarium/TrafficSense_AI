@@ -1,0 +1,2 @@
+epsilon_metres,minimum_samples,original_records,usable_spatial_records,unique_coordinates,clusters_discovered,clustered_collisions,noise_collisions,cluster_coverage,execution_seconds
+150.0,10,513801,513748,510870,5422,195866,317882,0.38124917274617126,2.912724898000306

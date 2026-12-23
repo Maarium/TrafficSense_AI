@@ -1,0 +1,2 @@
+training_population,training_sample,calibration_records,evaluation_records,encoded_features,number_of_trees,anomaly_threshold,calibration_anomaly_rate,detected_anomalies,unflagged_records,anomaly_rate,overall_severe_proportion,anomaly_severe_proportion,unflagged_severe_proportion,training_seconds,scoring_seconds
+311349,100000,100927,101525,50,150,0.5549281533355259,0.020004557749660645,1588,99937,0.0156414676188131,0.2624378231962571,0.23110831234256926,0.26293564945915926,0.65928752399941,1.3847766130002128

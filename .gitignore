@@ -1,0 +1,50 @@
+
+# TrafficSense repository exclusions
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/dist/
+
+# Raw and processed datasets
+/datasets/
+
+# Generated model binaries
+/models/
+*.joblib
+*.pkl
+
+# Generated analytical outputs
+/reports/
+/results/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local backups and temporary files
+/backups/
+*.bak
+*.zip
+*.log
+*.before_dashboard
+
+# Previous Streamlit implementation
+/app.py
+/.streamlit/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store

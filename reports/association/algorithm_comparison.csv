@@ -1,0 +1,3 @@
+algorithm,frequent_itemsets,execution_seconds
+Apriori,3321,3.6207558800006154
+FP-Growth,3321,5.502181730999837
